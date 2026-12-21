@@ -12,7 +12,7 @@ Open Medic 2025 (Assurance Maladie), R (readr, dplyr, ggplot2)
 
 
 - La part du cardiovasculaire va d'environ 9 % à 12 % selon les régions.
-![Régions](regions.png)
+![Régions](region.png)
 
 - Système rénine-angiotensine, cholestérol et bêtabloquants : environ 70 % des boîtes.
 ![Types](types.png)
